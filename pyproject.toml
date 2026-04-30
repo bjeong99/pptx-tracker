@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pptx-tracker"
+version = "0.1.0"
+description = "Version control for PowerPoint files, built for non-technical users."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+    "click>=8.1",
+    "rich>=13.0",
+    "gitpython>=3.1",
+    "python-pptx>=0.6.23",
+    "pydantic>=2.0",
+    "Pillow>=10.0",
+]
+
+[project.scripts]
+pptx-tracker = "pptx_tracker.cli:cli"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "pytest-cov>=4.1",
+    "ruff>=0.1",
+    "mypy>=1.5",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pptx_tracker"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.mypy]
+python_version = "3.11"
+strict = true

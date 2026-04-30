@@ -1,0 +1,1 @@
+- [pptx-tracker project context](project_pptx_tracker.md) — greenfield PPTX version-control CLI; Python+git+Click; gap analysis done 2026-04-29; Section 7 of ARCHITECTURE.md holds all amendments

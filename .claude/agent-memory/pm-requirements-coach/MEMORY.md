@@ -1,0 +1,2 @@
+- [pptx-tracker MVP decisions](project_pptx_tracker_mvp.md) — core product/design decisions from requirements discovery session
+- [pptx-tracker user profile](user_profile.md) — builder and end-user personas for pptx-tracker
